@@ -14,6 +14,11 @@ public class Etudiant {
 	void ajouterEtudiant() {
 		
 	}
+	
+	void supprimerEtudiant() {
+	
+		System.out.println("suppression etudiant");
+	}
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
