@@ -11,6 +11,9 @@ public class Etudiant {
 		this.name = name;
 	}
 
+	void ajouterEtudiant() {
+		
+	}
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
