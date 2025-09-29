@@ -14,7 +14,6 @@ public class Etudiant {
 	void ajouterEtudiant() {
 	System.out.println();	
 	}
-	;,<xcn
 	
 	void supprimerEtudiant() {
 	System.out.println();
