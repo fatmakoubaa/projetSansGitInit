@@ -16,7 +16,7 @@ public class Etudiant {
 	}
 	
 	void supprimerEtudiant() {
-	
+	System.out.println();
 		System.out.println("suppression etudiant");
 	}
 
