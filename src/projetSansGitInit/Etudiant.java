@@ -12,7 +12,12 @@ public class Etudiant {
 	}
 
 	void ajouterEtudiant() {
-		
+	System.out.println();	
+	}
+	
+	void supprimerEtudiant() {
+	System.out.println();
+		System.out.println("suppression etudiant");
 	}
 
 	public static void main(String[] args) {
